@@ -1,0 +1,39 @@
+
+ @font-face {
+            font-family: "Upheaval";
+            src: url(../fonts/upheavtt.ttf) ;
+        }
+.body{
+    
+    font-family: 'Upheaval' ;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+#h1{
+    background:linear-gradient(135deg, #3b3a3a, #161616) ;
+    color:rgb(255, 230, 0)
+    
+}   
+.ol{
+    
+    color: darkblue;
+}
+.p1{
+    color: darkblue
+}
+.h2{
+    
+    color:rgb(255, 0, 0)
+    
+}  
+.p2{
+    color: rgb(255, 230, 0)
+}
+.h3{
+    
+    color:rgb(255, 0, 0)
+    
+}  
+.p3{
+    color: rgb(255, 0, 0)
+}
